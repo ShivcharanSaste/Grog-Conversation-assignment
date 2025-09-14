@@ -1,0 +1,19 @@
+# Python / general
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+*.env
+secrets.json
+credentials.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
